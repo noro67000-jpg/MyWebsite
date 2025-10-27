@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8">
+  <title>MONEYFEST</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">MONE<span>Y</span>FEST</div>
+    <div class="right">
+      <div class="menu-icon">
+      <div></div>
+      <div></div>
+      <div></div>
+      </div>
+    </div>
+  </header>
+
+  <link rel="stylesheet" href="style.css">
+
+<header>                                                                 
+
+    <div class="card">
+      <h2>500+</h2>
+      <h4>участников</h4>
+      <p> уже зарабативают с нами</p>
+    </div>
+
+    <div class="card yellow">
+      <h2>10+</h2>
+      <h4>Професори</h4>
+      <p>помогают вам заработивать деньги</p>
+    </div>
+</header>
+
+   <section class="stats">
+    <div class="card yellow">
+      <h2>5</h2>
+      <h4>лет</h4>
+      <p>в бизнасе</p>
+    </div>
+
+    <div class="card red">
+      <h2>наша</h2>
+      <h4>цель</h4>
+      <p>помогать вам зарабативать, изучаем все детально</p>
+    </div>
+  </section>
+
+  
+<header>
+    <h2>зачем наша компания</h2>
+    <p>Наша компания поможет вам заработать деньги,
+       даже если вы не совершеннолетний,</p>
+       <header>
+        <p>это не имеет
+        значения, ведь у нас работает много людей,
+         главная цель - зарабатывать деньги с дома не уставая</p>
+       <header>
+        <p>у нас есть много бизнес-идей, над которыми мы также будем работать,</p>
+        <header>
+          <h1>Top 10 Biznes Mens</h1>
+          <p>1- Ellon Mask - Tesla, SpaseX, Neuralink, Twiter (X)</p>
+          <p>2- Jeff Bezos - Amazon, Blue Orirgin</p>
+          <p>3- Bernard Arnault - LVMH</p>
+          <p>4- Bill Gates - Microsoft, Bill & Melinda Gates Foundarion</p>
+          <p>5- Warren Buffett - Berkshire Hathaway</p>
+          <p>6- Mark Zuckerberg - Meta (Facebook, Instagram, Whatsapp)</p>
+          <p>7- Larry Page - Google, Alphabet</p>
+          <p>8- Sergey Brin - Google, Alphabet</p>
+          <p>9- Mukesh Ambani - Reliance Industries</p>
+          <p>10- Jack Ma - Alibaba Group</p>
+        </header>
+       </header>
+       </header> 
+      </header>
+
+<!-- Վերնաշերտը -->
+<div class="header">
+  <button id="loginBtn">Войти</button>
+</div>
+
+<!-- Գրանցման պատուհանը -->
+<div id="popup" class="popup">
+  <div class="popup-content">
+    <span class="close">&times;</span>
+    <h2>Գրանցում</h2>
+    <form>
+      <input type="text" placeholder="Անուն" required><br>
+      <input type="email" placeholder="Email" required><br>
+      <input type="password" placeholder="Գաղտնաբառ" required><br>
+      <button type="submit">Ուղարկել</button>
+    </form>
+  </div>
+</div>
+
+<script>
+  const popup = document.getElementById("popup");
+  const loginBtn = document.getElementById("loginBtn");
+  const closeBtn = document.querySelector(".close");
+
+  // երբ սեղմում են "Войти"
+  loginBtn.addEventListener("click", () => {
+    popup.style.display = "block";
+  });
+
+  // երբ սեղմում են փակելու X-ը
+  closeBtn.addEventListener("click", () => {
+    popup.style.display = "none";
+  });
+
+  // երբ սեղմում են պատուհանի դուրսը՝ փակվի
+  window.addEventListener("click", (e) => {
+    if (e.target === popup) {
+      popup.style.display = "none";
+    }
+  });
+</script>
+
+
+<footer>
+  Կապ ինձ հետ - +374 94 34 10 57
+</footer>
+<script src="./app.js"></script>
+</body>
+</html>   

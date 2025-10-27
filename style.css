@@ -1,0 +1,237 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: rgba(30, 255, 0, 0.76);
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color:  black;
+}
+
+.logo span {
+  color: #f5c000;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.login {
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.menu-icon {
+  width: 40px;
+  height: 40px;
+  background-color: black;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6x;
+}
+
+.menu-icon div {
+  width: 20px;
+  height: 3px;
+  background-color: white;
+  border-radius: 2px;
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  margin: 0;
+  padding: 50px;
+}
+
+
+.stats {
+  display: gird;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  justify-items: center;
+}
+
+.card {
+  width: 250px;
+  padding: 25px;
+  border: 1.5px, solid #eee;
+  border-radius: 10px;
+  text-align: left;
+  box-shadow: 0 0 8px rgba(0,0,0,0.03);
+  transition: 0.3s;
+
+}
+
+
+.card.yellow {
+  border-color: #f5c000;
+}
+
+.card.hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+
+card.h2 {
+  margin: 0;
+  font-size: 28px;
+  color: black;
+}
+
+
+.card.h4 {
+  margin: 10px 0;
+  font-size: bold;
+  color: black;
+}
+
+.card.red {
+  border-color: rgb(255, 0, 0);
+  color: #333;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+
+/*Модальное окно */
+.model{
+  display: none;
+  position: fixed;
+  z-index: 10;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.6);
+}
+
+
+/*контейнер формы*/
+.model-content {
+  background-color: #fff;
+  margin: 10% auto;
+  padding: 30px;
+  border-radius: 10px;
+  width: 300px;
+  text-align: left;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Закрыть (Х)*/
+.close {
+  color: #333;
+  float: right;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+
+/*Поля и кнопки */
+.model-content input {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+
+.model-content button {
+  width: 100%;
+  padding: 10px;
+  background: #00a36c;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: bold;
+  cursor: pointer;
+}
+
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Վերնաշերտ */
+.header {
+  background-color: #00ff3c;
+  padding: 15px;
+  text-align: right;
+}
+
+/* Կոճակը */
+#loginBtn {
+  background: black;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+}
+
+/* Պատուհանը */
+.popup {
+  display: none; /* Սկզբում փակ */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+}
+
+/* Ներքին բլոկը */
+.popup-content {
+  background: white;
+  width: 300px;
+  margin: 100px auto;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* Փակելու X նշանը */
+.close {
+  float: right;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Մուտքագրման դաշտեր */
+input {
+  width: 80%;
+  padding: 8px;
+  margin: 10px 0;
+}
+
+button[type="submit"] {
+  background-color: #00ff3c;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
